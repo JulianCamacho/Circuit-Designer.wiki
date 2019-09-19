@@ -1,5 +1,4 @@
-![Logo](C:\Users\toshiba\Pictures\LogoTEC.png)
-\
+## Instituto Tecnológico de Costa Rica
 Área de Ingeniería en Computadores  
 Algoritmos y Estructuras de Datos I (CE 1103)  
 Segundo Semestre  
