@@ -1,4 +1,4 @@
-![TEC LOGO](C:\Users\toshiba\Pictures\LogoTEC.png)
+![Logo](C:\Users\toshiba\Pictures\LogoTEC.png)
 \
 Área de Ingeniería en Computadores  
 Algoritmos y Estructuras de Datos I (CE 1103)  
